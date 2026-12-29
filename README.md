@@ -2,8 +2,6 @@
 
 ## 👨‍💻 Me
 #### Data Science Graduate 🎓 - Faculty of Mathematics and Information Science - Warsaw University of Technology 🏛
-I'm passionate about **Machine Learning** and **Data Science**.
-I enjoy learning and exploring new technologies.  
 
 ## 🛠️ Projects
 
