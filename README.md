@@ -1,5 +1,3 @@
-# 👋 Hi, I'm Bartek
-
 ## 👨‍💻 Me
 #### Data Science Graduate 🎓 - Faculty of Mathematics and Information Science - Warsaw University of Technology 🏛
 
